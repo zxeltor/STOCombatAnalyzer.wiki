@@ -28,3 +28,5 @@ A STO combat log is mostly a CSV file. Assuming the author of the above reddit p
 11. Flags(Critical, Flank, Dodge, Miss etc)
 12. Magnitude
 13. Base magnitude
+
+The above fields are what I use to populate my [CombatEvent](https://github.com/zxeltor/STOCombatAnalyzer/wiki/How-the-application-works#combat-object-hierarchy) object.
