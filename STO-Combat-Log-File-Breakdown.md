@@ -1,9 +1,7 @@
 When I headed out looking for information on the STO combat log files, I found the following reddit post.
 [https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/](https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/)
 
-A STO combat log is basically a CSV file. Assuming the author of the above reddit post is correct, a log line breaks down to the following fields:
-
-### Example lines from a log file on my local computer.
+### Example file output from a STO combat log.
 ```
 24:04:13:13:10:03.9::Sindari,P[13112078@59823 Sindari@Ackamandar],,*,Broln’ta Cruiser,C[265242 Space_Tzenkethi_Cruiser_Var2],Plasma Array,Pn.4g1l7r,Plasma,Critical|Flank,219.621,4035.1
 24:04:13:13:10:03.9::zxeltor,P[2117915@4455101 zxeltor@zxeltor],,*,Broln’ta Cruiser,C[265242 Space_Tzenkethi_Cruiser_Var2],Phaser Wide Angle Dual Heavy Beam Bank,Pn.H0nxac1,Phaser,,573.766,4007.87
@@ -15,6 +13,7 @@ A STO combat log is basically a CSV file. Assuming the author of the above reddi
 24:04:13:13:10:04.4::zxeltor,P[2117915@4455101 zxeltor@zxeltor],,*,Broln’ta Cruiser,C[265242 Space_Tzenkethi_Cruiser_Var2],Beam Array,Pn.Cujitu,Phaser,Critical,4234.13,6271.21
 ```
 ### How each line breaks down by field:
+A STO combat log is basically a CSV file. Assuming the author of the above reddit post is correct, a log line breaks down to the following fields.
 1. Timestamp
 2. Display name of owner
 3. Internal name of owner
