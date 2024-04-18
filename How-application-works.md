@@ -9,7 +9,7 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
     * The list of CombatEvents is used to determine periods of time when the player is in combat. Each of these instances becomes a Combat object.
       * This list is what populates the "Combat List" in the UI. Circled in green.
     * Each Combat object uses the sub-list of CombatEvents it's assigned for the time period, and divides them into a collection of Players and Non-Players.
-    * The Player and Non-Player lists inside of the Combat object, are lists a CombatEntitys. A CombatEntity represents a Player and Non-Player character.
+    * The Player and Non-Player lists inside of the Combat object, are lists of CombatEntity objects. A CombatEntity represents a Player and Non-Player character.
       * When a Combat is selected (from the section circled in green), the section of the UI circled in red is populated with it's information, which includes it's list of Players and Non-Players.
     * Each CombatEntity has a list of CombatEvents related to the Player or Non-Player.
-      * When a Player or Non-Player is selected, it's list of CombatEvents are what populate the data grid circled in blue.
+      * When a Player or Non-Player is selected (from the section circled in red), it's list of CombatEvent objects are what populate the data grid circled in blue.
