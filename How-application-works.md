@@ -16,10 +16,11 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
 
 # Combat Object Hierarchy
 
+`
 * Combat
   * CombatStartTime
   * CombatEndTime
-  * Players List<CombatEntity>
+  * Players List<<CombatEntity>>
   * Non-Players List<CombatEntity>
 
 * CombatEntity
@@ -28,4 +29,4 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
   * CombatEvents List<CombatEvent>
 
 * CombatEvent
-
+`
