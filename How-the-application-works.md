@@ -15,18 +15,37 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
       * When a Player or Non-Player is selected (from the section circled in red), it's list of **CombatEvent** objects are what populate the data grid circled in blue.
 
 # Combat Object Hierarchy
+A diagram of the 3 objects which makeup the Combat object hierarchy.
 
-`
-* Combat
-  * CombatStartTime
-  * CombatEndTime
-  * Players List<<CombatEntity>>
-  * Non-Players List<CombatEntity>
+Note: Only relevant properties are shown.
+```
+Combat
+{
+  PlayerEntities: List<CombatEntity>
+  NonPlayerEntities: List<CombatEntity>
+}
 
-* CombatEntity
-  * CombatStartTime
-  * CombatEndTime
-  * CombatEvents List<CombatEvent>
+CombatEntity
+{
+  CombatEventList: List<CombatEvent>
+}
 
-* CombatEvent
-`
+* Each CombatEvent represents a line from the STO combat logs, and each property 
+shown represents a parsed piece of data from that line.
+CombatEvent
+{
+  Timestamp
+  OwnerDisplay
+  OwnerId
+  SourceLabel
+  SourceId
+  TargetLabel
+  TargetId
+  EventLabel
+  EventId
+  Type
+  Flags
+  Magnitude
+  MagnitudeBase
+}
+```
