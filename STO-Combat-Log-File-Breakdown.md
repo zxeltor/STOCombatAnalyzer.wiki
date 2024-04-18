@@ -1,7 +1,7 @@
 When I headed out looking for information on the STO combat log files, I found the following reddit post.
 [https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/](https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/)
 
-A STO combat log is mostly a CSV file. Assuming the author of the above reddit post is correct, a log line breaks down to the following fields:
+A STO combat log is basically a CSV file. Assuming the author of the above reddit post is correct, a log line breaks down to the following fields:
 
 ### Example lines from a log file on my local computer.
 ```
