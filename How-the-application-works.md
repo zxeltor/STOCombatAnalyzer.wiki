@@ -4,7 +4,7 @@
 When you click on the Parse Log(s) button in the UI, the following series of events occurs.
 * The application uses the configured combat log folder, and file search pattern, to get a list of combat log files.
 * Each line in every file is parsed, and converted into an object called a **CombatEvent**.
-* All of the **CombatEvents** from all files are sorted by timestamp, and the list of **CombatEvents** are used to generate the Combat hierarchy.
+* All of the **CombatEvents** from all files are sorted by timestamp, and the list of **CombatEvents** are used to generate the **Combat** hierarchy.
   * **Combat** hierarchy
     * The list of **CombatEvents** is used to determine periods of time when the player is in combat. Each of these instances becomes a Combat object.
       * This list is what populates the "Combat List" in the UI. Circled in green.
