@@ -19,13 +19,13 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
 * Combat
   * CombatStartTime
   * CombatEndTime
-  * Entities List<CombatEntity>
+  * Players List<CombatEntity>
+  * Non-Players List<CombatEntity>
 
 * CombatEntity
   * CombatStartTime
   * CombatEndTime
-  * Player List<CombatEvent>
-  * Non-Player List<CombatEvent>
+  * CombatEvents List<CombatEvent>
 
 * CombatEvent
 
