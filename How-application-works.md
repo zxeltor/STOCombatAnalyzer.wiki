@@ -13,3 +13,19 @@ When you click on the Parse Log(s) button in the UI, the following series of eve
       * When a **Combat** is selected (from the section circled in green), the section of the UI circled in red is populated with it's information, which includes it's list of Players and Non-Players.
     * Each **CombatEntity** has a list of **CombatEvents** related to the Player or Non-Player.
       * When a Player or Non-Player is selected (from the section circled in red), it's list of **CombatEvent** objects are what populate the data grid circled in blue.
+
+# Combat Hierarchy
+
+* Combat
+  * CombatStartTime
+  * CombatEndTime
+  * Entities List<CombatEntity>
+
+* CombatEntity
+  * CombatStartTime
+  * CombatEndTime
+  * Player List<CombatEvent>
+  * Non-Player List<CombatEvent>
+
+* CombatEvent
+
