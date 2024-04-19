@@ -1,5 +1,6 @@
 # Revision History
-- 1.0.1-beta.1: Made a few changes to the Settings tab. Added a description for each setting, and modified the STO folder detection logic.
+- 1.0.0-beta.1: Made a few changes to the Settings tab. Added a description for each setting, and modified the STO folder detection logic.
+- 1.0.0-beta.2: Did a cleanup. Have a new click-once publish option for the project. Deployed installer.
 
 # Future Endeavors
 1. Work on a GitHub workflow to build the application.
