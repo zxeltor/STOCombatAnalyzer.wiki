@@ -35,8 +35,8 @@ CombatEntity
   CombatEventList: List<CombatEvent>
 }
 
-* Each CombatEvent represents a line from the STO combat logs, and each property 
-shown represents a parsed piece of data from that line.
+// Each CombatEvent represents a line from the STO combat logs, and each property 
+// shown represents a parsed piece of data from that line.
 CombatEvent
 {
   Timestamp
