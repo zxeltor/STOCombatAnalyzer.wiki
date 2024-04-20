@@ -7,6 +7,7 @@
 I've been working on a ClickOnce installer for the application. 
 
 If you're interested, you can install it from here. [Installer](https://starfleet.engineer/StoCombatAnalyzer/Installer/StoCombatAnalyzer.application)
+
 If you don't have the pre-requisites installed, or you're not sure, you can try this installer. [Setup](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
 ## Pre-Requisites
