@@ -1,4 +1,4 @@
-When I headed out looking for information on the STO combat log files, I found the following reddit post.
+I found the following reddit post while I was looking for information on the STO combat log files.
 [https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/](https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/)
 
 ### Example file output from a STO combat log.
