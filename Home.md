@@ -1,6 +1,23 @@
 # Revision History
 - 1.0.0-beta.1: Made a few changes to the Settings tab. Added a description for each setting, and modified the STO folder detection logic.
 - 1.0.0-beta.2: Did a cleanup. Have a new click-once publish option for the project. Deployed installer.
+- 1.0.0.13-beta.2: Fixed a bug with the Combat End time logic. Updated logic a bit with Combat start and end to improve performance.
+
+# Installer
+I've been working on a ClickOnce installer for the application. 
+
+If you're interested, you can install it from here. 
+[Installer](https://starfleet.engineer/StoCombatAnalyzer/Installer/StoCombatAnalyzer.application)
+
+If you don't have the pre-requisites installed, or you're not sure, you can try this installer. 
+[Setup](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe))
+
+## Pre-Requisites
+.NET 8 runtime
+
+I've been working on a ClickOnce installer for the application.
+
+
 
 # Future Endeavors
 1. Work on a GitHub workflow to build the application.
