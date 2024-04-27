@@ -19,6 +19,11 @@ Steps taken to generate a Combat Hierarchy:
   * When a **Combat** is selected (from the section circled in green), the section of the UI circled in red is populated with it's information, which includes it's list of Players and Non-Players.
 * Each **CombatEntity** has a list of **CombatEvents** related to the Player or Non-Player.
   * When a Player or Non-Player is selected (from the section circled in red), it's list of **CombatEvent** objects are what populate the data grid circled in blue.
+* Each **CombatEntity** has a list of **CombatEvents** related to the Player or Non-Player.
+  * When a Player or Non-Player is selected (from the section circled in red), it's list of **CombatEvent** broken down by event type, are listed in the TreeView circled in orange.
+* Each **CombatEntity** has a list of **CombatEvents** related to the Player or Non-Player.
+  * When a Player or Non-Player is selected (from the section circled in red), it's list of **CombatEvent** Magnitude and MagnitudeBase values are displayed in the Plot circled in yellow.
+
 
 ## Class Diagram
 A high level class diagram of the 3 objects which makeup the Combat object hierarchy.
