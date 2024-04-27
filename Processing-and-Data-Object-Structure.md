@@ -2,7 +2,7 @@
 
 The following screen shot is an example of what the application looks like after parsing a group of log files.
 
-![Main UI](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShotWHighlights.jpg)
+![Main UI](https://github.com/zxeltor/STOCombatAnalyzer/blob/develop/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShotWHighlights.jpg)
 
 # Processing Steps
 When you click on the Parse Log(s) button in the UI, the following series of events occurs.
