@@ -11,10 +11,6 @@ If you don't have the pre-requisites installed, or you're not sure, you can try 
 ## Pre-Requisites
 .NET 8 runtime
 
-I've been working on a ClickOnce installer for the application.
-
-
-
 # Future Endeavors
 1. Work on a GitHub workflow to build the application.
 2. Figure out the nuances of the STO combat logs, so I can include more/correct statistics in the APP.
