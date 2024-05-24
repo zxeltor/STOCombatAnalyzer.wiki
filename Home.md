@@ -12,6 +12,5 @@ If you don't have the pre-requisites installed, or you're not sure, you can try 
 .NET 8 runtime
 
 # Future Endeavors
-1. Work on a GitHub workflow to build the application.
-2. Figure out the nuances of the STO combat logs, so I can include more/correct statistics in the APP.
-3. When I'm more comfortable with the STO logs, work on a real-time analyzer component.
+1. Figure out the nuances of the STO combat logs, so I can include more/correct statistics in the APP.
+2. When I'm more comfortable with the STO logs, work on a real-time analyzer component.
