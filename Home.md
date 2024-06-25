@@ -14,3 +14,9 @@ If you don't have the pre-requisites installed, or you're not sure, you can try 
 .NET 8 runtime
 
 # Screen Shots
+
+![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot.jpg)
+
+![The tools and settings tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_tools.jpg)
+
+![The about tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_about.jpg)
