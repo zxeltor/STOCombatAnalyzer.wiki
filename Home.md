@@ -1,16 +1,16 @@
 # Revision History
-The application is in alpha, so I won't be providing detailed revision info until beta is reached.
+2024-06-24 - Added the map detection feature, and updated the version to 1.1.0.
 
 # Installer
-I've been working on a ClickOnce installer for the application. 
+The installer uses Click-Once technology. After initial installation, the application will check with the server each time it's launch, and gives the option to update itself.
 
 If you're interested, you can install it from here. [Installer](https://starfleet.engineer/StoCombatAnalyzer/Installer/StoCombatAnalyzer.application)
 
 If you don't have the pre-requisites installed, or you're not sure, you can try this installer. [Setup](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
+**Note:** The installer is signed with a test certificate, so Windows will pop up warnings about the installer.
+
 ## Pre-Requisites
 .NET 8 runtime
 
-# Future Endeavors
-1. Figure out the nuances of the STO combat logs, so I can include more/correct statistics in the APP.
-2. When I'm more comfortable with the STO logs, work on a real-time analyzer component.
+# Screen Shots
