@@ -1,3 +1,4 @@
+# Tools
 
 
 latest CombatMapDetectionSettings.json file from [STOCombatAnalyzer.Settings](https://github.com/zxeltor/STOCombatAnalyzer.Settings) repo.
