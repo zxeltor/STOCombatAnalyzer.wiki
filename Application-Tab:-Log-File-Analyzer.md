@@ -1,1 +1,2 @@
-fdfd
+Figure 1:  A screen shot of the main application tab.
+![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot.jpg)
