@@ -1,4 +1,4 @@
-# Interface Breakdown
+# Interface Layout
 When you click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) **Parse Log(s)** button, the application goes to the STO combat log folder and parses all available combat logs. The log entries are then organized into combat instances, which populates the **Combat List** dropdown list.
 
 ## Combat List
