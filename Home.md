@@ -5,7 +5,7 @@
 - 2024-07-02 - 1.3.0 - Made changes to map detection logic. Added map detection settings editor tab.
 
 # Installer
-The installer uses Click-Once technology. After initial installation, the application will check with the server each time it's launch, and gives the option to update itself.
+The installer uses Click-Once technology. After initial installation, the application checks with the server each time it's launch, and gives the option to update itself.
 
 If you're interested, you can install it from here. [Installer](https://starfleet.engineer/StoCombatAnalyzer/Installer/StoCombatAnalyzer.application)
 
