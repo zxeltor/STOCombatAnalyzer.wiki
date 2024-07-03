@@ -1,1 +1,2 @@
-dsd
+Figure 1:  A screen shot of the About tab.
+![Detection settingss](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_detection.jpg)
