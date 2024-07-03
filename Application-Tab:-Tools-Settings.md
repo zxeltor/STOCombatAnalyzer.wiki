@@ -1,2 +1,2 @@
-Figure 1:  A screen shot of the main application tab.
+Figure 1:  A screen shot of the Tools/Settings tab.
 ![Tools/Settings tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_tools.jpg)
