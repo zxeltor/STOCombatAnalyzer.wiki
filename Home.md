@@ -3,6 +3,7 @@
 - 2024-06-25 - 1.1.1 - Fixed [Issue 1](https://github.com/zxeltor/STOCombatAnalyzer/issues/1). A couple other minor changes.
 - 2024-06-26 - 1.1.2 - Made some enhancements to the map detection logic.
 - 2024-07-02 - 1.3.0 - Made changes to map detection logic. Added map detection settings editor tab.
+- 2024-07-04 - 1.3.1 - Made some quality of life improvements. Mostly for the detections settings tab.
 
 ***
 
