@@ -4,6 +4,7 @@
 - 2024-06-26 - 1.1.2 - Made some enhancements to the map detection logic.
 - 2024-07-02 - 1.3.0 - Made changes to map detection logic. Added map detection settings editor tab.
 - 2024-07-04 - 1.3.1 - Made some quality of life improvements. Mostly for the detections settings tab.
+- 2024-07-10 - 1.4.0 - Added a new search box to the data grid section of the UI.
 
 ***
 
