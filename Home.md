@@ -5,6 +5,7 @@
 - 2024-07-02 - 1.3.0 - Made changes to map detection logic. Added map detection settings editor tab.
 - 2024-07-04 - 1.3.1 - Made some quality of life improvements. Mostly for the detections settings tab.
 - 2024-07-10 - 1.4.0 - Added a new search box to the data grid section of the UI.
+- 2024-07-28 - 1.5.0 - Added a new option in settings. You can choose to combine pet entities in the UI, so it combines pet data by display label, instead of display each by unique id. Also added a pretty new icon.
 
 ***
 
