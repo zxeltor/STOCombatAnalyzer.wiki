@@ -6,6 +6,8 @@
 - 2024-07-04 - 1.3.1 - Made some quality of life improvements. Mostly for the detections settings tab.
 - 2024-07-10 - 1.4.0 - Added a new search box to the data grid section of the UI.
 - 2024-07-28 - 1.5.0 - Added a new option in settings. You can choose to combine pet entities in the UI, so it combines pet data by display label, instead of display each by unique id. Also added a pretty new icon.
+- 2024-08-11 - 1.6.0 - Modified current combat entity metrics, and added several more. Current metrics (Damage, DPS, Max Hit, Hull Damage, Shield Damage, Attacks, Crit %, Flank %, Kills, Heals, and HPS).
+- 2024-08-11 - 1.6.1 - Did a little cleanup, and some restyling for the combat entity treeview control.
 
 ***
 
