@@ -9,7 +9,8 @@
 - 2024-08-11 - 1.6.0 - Modified current combat entity metrics, and added several more. Current metrics (Damage, DPS, Max Hit, Hull Damage, Shield Damage, Attacks, Crit %, Flank %, Kills, Heals, and HPS).
 - 2024-08-11 - 1.6.1 - Did a little cleanup, and some restyling for the combat entity treeview control.
 - 2024-08-13 - 1.7.0 - Reorganized the UI a bit to improve workflow and layout. Added a couple parameters to support the layout changes.
-- 2024-08-14 - 1.8.0 - Added a feature to event type breakdown section. You can now pick which metric to display in the barchart.
+- 2024-08-14 - 1.8.0 - Added a feature to event type breakdown section. You can now pick which metric to display in the bar chart.
+- 2024-08-16 - 1.9.0 - Add a new configurable feature to detect player inactive timespans, and apply them to DPS and HPS metrics.
 
 ***
 
