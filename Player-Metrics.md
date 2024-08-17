@@ -12,7 +12,7 @@ Each combat instance has a list of players. Each player has a list of events/abi
   - See [Map-Detection](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 
 # Player level Metrics
-Most of the player level metrics are a total for all events/abilities combined.
+Most of the player level metrics are a total for all EventTypes combined.
 
 - **Name**: The display label for the player in game.
 - **Id**: A unique id for the player, not typically displayed in game.
@@ -30,14 +30,14 @@ Most of the player level metrics are a total for all events/abilities combined.
 # EventType level Metrics
 Each event/ability/weapon counts as an event type. i.e Phaser Array, Plasma Torpedo, Gravity Well III, and etc. 
 
-- **Damage**: The total amount of damage for this event type by the player.
-- **DPS**: Damage per second for this event type by the player.
-- **Heals**: The total amount of heals for this event type by the player.
-- **HPS**: Heals per second for this event type by the player.
-- **MaxDamageHit**: The highest damage hit for this event type by the player.
-- **HullDamage**: The total amount of damage to the hull of a ship (or player HP), for this event type by the player.
-- **ShieldDamage**: The total amount of shield damage done by this event type by the player.
-- **Attacks**: The total number of attacks of this event type by the player.
-- **Kills**: The total number of kill of this event type by the player.
-- **CriticalPercentage**: The critical hit chance achieved for this event type by the player.
-- **FlankPercentage**: The flank hit chance achieved for this event type by the player.
+- **Damage**: The total amount of damage for this EventTypes by the player.
+- **DPS**: Damage per second for this EventTypes by the player.
+- **Heals**: The total amount of heals for this EventTypes by the player.
+- **HPS**: Heals per second for this EventTypes by the player.
+- **MaxDamageHit**: The highest damage hit for this eEventTypes by the player.
+- **HullDamage**: The total amount of damage to the hull of a ship (or player HP), for this EventTypes by the player.
+- **ShieldDamage**: The total amount of shield damage done by this EventTypes by the player.
+- **Attacks**: The total number of attacks of this EventTypes by the player.
+- **Kills**: The total number of kill of this EventTypes by the player.
+- **CriticalPercentage**: The critical hit chance achieved for this EventTypes by the player.
+- **FlankPercentage**: The flank hit chance achieved for this EventTypes by the player.
