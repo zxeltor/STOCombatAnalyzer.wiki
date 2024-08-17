@@ -13,7 +13,7 @@ Each combat instance has a list of Players. Each Player has a list of events/abi
   - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 
 ## Player level Metrics
-Most of the player level metrics are total for all events/abilities combined.
+Most of the player level metrics are a total for all events/abilities combined.
 
 - Name: The display label for the player in game.
 - Id: A unique id for the player, not typically displayed in game.
