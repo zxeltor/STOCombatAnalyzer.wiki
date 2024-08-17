@@ -52,6 +52,8 @@ After you have a either successfully built the app, or downloaded and installed 
 
   - (Optional) **PurgeCombatLogs**: Enable combat log folder purge at application startup.
     - Note: If only one combat log exists, it won't be purged regardless of how old it is.
+    - (Optional) **Purge Now button**: You can click this button to trigger the purge of you log folder.
+      - **Note:** This works regardless of **PurgeCombatLogs** being enabled, but will use **HowLongToKeepLogs** to determine what to purge.
     - (Conditional) **HowLongToKeepLogs**: How long to keep logs in days, before they are purged.
 
   - (Optional) **DebugLogging**: Enables debug logging. This also enables/disables a few information dialogs in the UI.
