@@ -18,9 +18,7 @@
 # Installer
 The installer uses Click-Once technology. After initial installation, the application checks with the server each time it's launch, and gives the option to update itself.
 
-If you're interested, you can install it from here. [Installer](https://starfleet.engineer/StoCombatAnalyzer/Installer/StoCombatAnalyzer.application)
-
-If you don't have the pre-requisites installed, or you're not sure, you can try this installer. [Setup](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
+[Download](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
 **Note:** The installer is signed with a test certificate, so Windows will pop up warnings about the installer.
 
