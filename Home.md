@@ -1,6 +1,7 @@
 #### Welcome to the wiki for Star Trek Online Combat Analyzer
 
 - [Overview](#overview)
+- [Discussion](#discussion)
 - [Revision History](#revision-history)
 - [Installer](#installer)
 - [Quick Start](#quick-start)
@@ -12,6 +13,11 @@ Star Trek Online Combat Analyzer began as a project to squelch extreme boredom. 
 It started as a small research project in April 2024, and it's become an app I use constantly to explore my adventures in STO.
 
 Feel free to download and play with the app. See the [Installer](#installer) section if you're interested.
+
+# Discussion
+I've done quite a bit to document the application here on the wiki. If you can't find what you're look for here on the wiki, feel free to check out Github [discussions](https://github.com/zxeltor/STOCombatAnalyzer/discussions) for this project. Feel free to pop in to peruse or ask your questions.
+
+**Note:** This is a personal project, and I work full-time. Please keep this in mind when hitting up discussions. It might be a few hours or longer before I reply.
 
 # Revision History
 
