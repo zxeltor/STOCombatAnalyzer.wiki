@@ -26,7 +26,8 @@ Most of the player level metrics are a total for all events/abilities combined.
 - **Damage**: The total amount of damage between **Started** and **Ended** for the player. 
 - **DPS**: The total amount of DPS between **Started** and **Ended** for the player. 
 - (Experimental/Optional) **Inactive**: The total amount of time the player was inactive between **Started** and **Ended**.
-  - Note: This will adjust your DPS and HPS values if this feature is enabled. See **EnableInactiveTimeAdjustments** in [Tools/Settings](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Application-Tab:-Tools-Settings#settings)
+  - Note: This will adjust your DPS and HPS values if this feature is enabled. 
+  - See **EnableInactiveTimeAdjustments** in [Tools/Settings](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Application-Tab:-Tools-Settings#settings)
 
 ## Event/Ability level Metrics
 - **Damage**: The total amount of damage for this event/ability type by the player.
@@ -37,6 +38,6 @@ Most of the player level metrics are a total for all events/abilities combined.
 - **HullDamage**: The total amount of damage to the hull of a ship (or player HP), for this event/ability type by the player.
 - **ShieldDamage**: The total amount of shield damage done by this event/ability type by the player.
 - **Attacks**: The total number of attacks of this event/ability type by the player.
-- **Kills**: The total number of kill of this event/ability type by the player. 
+- **Kills**: The total number of kill of this event/ability type by the player.
 - **CriticalPercentage**: The critical hit chance achieved for this event/ability type by the player.
 - **FlankPercentage**: The flank hit chance achieved for this event/ability type by the player.
