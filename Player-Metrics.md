@@ -26,7 +26,7 @@ Most of the player level metrics are a total for all events/abilities combined.
 - **Damage**: The total amount of damage between **Started** and **Ended** for the player. 
 - **DPS**: The total amount of DPS between **Started** and **Ended** for the player. 
 - (Experimental/Optional) **Inactive**: The total amount of time the player was inactive between **Started** and **Ended**.
-  - Note: This will adjust your DPS and HPS values if this feature is enabled.
+  - Note: This will adjust your DPS and HPS values if this feature is enabled. See **EnableInactiveTimeAdjustments** in [Tools/Settings](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Application-Tab:-Tools-Settings#settings)
 
 ## Event/Ability level Metrics
 - **Damage**: The total amount of damage for this event/ability type by the player.
