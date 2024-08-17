@@ -48,10 +48,15 @@ After you have a either successfully built the app, or downloaded and installed 
     - **Note:** Setting this parameter can reduce the time the application takes to parse the STO combat log file(s).
   - (Optional) **PurgeCombatLogs**: Enable combat log folder purge at application startup.
     - Note: If only one combat log exists, it won't be purged regardless of how old it is.
-  - (Optional) **HowLongToKeepLogs**: How long to keep logs in days, before they are purged.
+    - (Conditional) **HowLongToKeepLogs**: How long to keep logs in days, before they are purged.
   - (Optional) **DebugLogging**: Enables debug logging. This also enables/disables a few information dialogs in the UI.
     - **Open Log File**: This button attempts to open the log file for the application in your default text file viewer/editor.
   - (Optional) **DetectionsSettingsVisibleInUi**: This is an experimental feature. This makes the Detection Setting Editor tab in the UI visible.
+    - See the wiki page concerning this feature [Map Detection Settings](/Map-Detection)
+  - (Optional) **CombinePets**: By default, the application will display each unique pet by it's GameId. This can clutter the pet only display option in the UI. If this is enabled, it groups pets with the same label/type.
+  - (Optional) **DisplayParseResults**: If enabled, a dialog will appear after the Parse Logs button is clicked in the UI, and will display results on what files were parsed and other stats.
+  - (Optional) **EnableInactiveTimeAdjustments**: If enabled, the application will attempt to detect Inactive time(s) for a Player. Inactive time(s) are displayed in the UI, and will be used to adjust DPS and HPS values.
+    - (Conditional) **MinDelayInSecondsBeforeInactive**: A Player needs to be inactive for this many seconds, before a timespan can be marked as Inactive. Inactive means the user was in combat, and not attacking.
 
 - Switch to the Log File Analyzer tab:
 - Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If successful, a dialog will appear and inform you of success, or failure. If a failure occurs, there should be details on what to do.
