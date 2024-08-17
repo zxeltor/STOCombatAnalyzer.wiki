@@ -1,7 +1,7 @@
 # Revision History
 
 | Date | Version | Description |
-| -------- | ------- | ------- |
+| ------------ | ------- | ------- |
 | 2024-06-24 | 1.1.0 | Added the map detection feature.
 | 2024-06-25 | 1.1.1 | Fixed [Issue 1](https://github.com/zxeltor/STOCombatAnalyzer/issues/1). A couple other minor changes.
 | 2024-06-26 | 1.1.2 | Made some enhancements to the map detection logic.
