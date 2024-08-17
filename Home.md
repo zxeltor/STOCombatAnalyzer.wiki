@@ -52,7 +52,7 @@ After you have a either successfully built the app, or downloaded and installed 
   - (Optional) **DebugLogging**: Enables debug logging. This also enables/disables a few information dialogs in the UI.
     - **Open Log File**: This button attempts to open the log file for the application in your default text file viewer/editor.
   - (Optional) **DetectionsSettingsVisibleInUi**: This is an experimental feature. This makes the Detection Setting Editor tab in the UI visible.
-    - See the wiki page concerning this feature [Map Detection Settings](/Map-Detection)
+    - See the wiki page concerning this feature [Map Detection Settings](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
   - (Optional) **CombinePets**: By default, the application will display each unique pet by it's GameId. This can clutter the pet only display option in the UI. If this is enabled, it groups pets with the same label/type.
   - (Optional) **DisplayParseResults**: If enabled, a dialog will appear after the Parse Logs button is clicked in the UI, and will display results on what files were parsed and other stats.
   - (Optional) **EnableInactiveTimeAdjustments**: If enabled, the application will attempt to detect Inactive time(s) for a Player. Inactive time(s) are displayed in the UI, and will be used to adjust DPS and HPS values.
