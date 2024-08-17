@@ -1,5 +1,3 @@
-
-`
 /// <summary>
 ///     The total amount of damage for this event/ability type by the player.
 /// </summary>
@@ -54,4 +52,3 @@ public double CriticalPercentage { get; private set; }
 ///     The flank hit chance achieved for this event/ability type by the player.
 /// </summary>
 public double FlankPercentage { get; private set; }
-`
