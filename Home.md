@@ -1,4 +1,4 @@
-# Welcome to the wiki for Star Trek Online Combat Analyzer
+## Welcome to the wiki for Star Trek Online Combat Analyzer
 
 - [Overview](#overview)
 - [Revision History](#revision-history)
