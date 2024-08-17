@@ -1,6 +1,10 @@
 Welcome to the wiki for Star Trek Online Combat Analyzer
 
-[[TOC]]
+**Table of contents:**
+- [Revision History](#revision-history)
+- [Installer](#installer)
+- [Quick Start](#quick-start)
+- [Screen Shots](#screen-shots)
 
 # Revision History
 
