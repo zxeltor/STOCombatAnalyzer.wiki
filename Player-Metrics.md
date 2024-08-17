@@ -11,7 +11,7 @@ Each combat instance has a list of players. Each player has a list of events/abi
 - **Events**: The total number of events/abilities used.
 - (Experimental) **Map**: The name of the map where combat took place.
   - It's difficult detecting a map using the STO combat log. In most cases, the best it can do is detect if the map is ground or space based.
-  - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
+  - See [Map-Detection](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 
 ## Player level Metrics
 Most of the player level metrics are a total for all events/abilities combined.
