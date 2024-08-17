@@ -19,12 +19,12 @@
 ***
 
 # Installer
-The installer uses Click-Once technology. After initial installation, the application checks with the server each time it's launched, and gives the user the option to automatically update it. This saves the user from constantly having to manually download newer versions.
+The installer uses Click-Once technology. After initial download and installation, the application checks with the server each time it's launched, and gives the user the option to automatically update it. This saves the user from constantly having to manually download and install newer versions.
 
 [Download](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
 **Notes:** 
-- The installer is signed with a test certificate, so Windows will pop up warnings about the installer.
+- The installer is signed with a test certificate, so Windows will pop up warnings about the installer not be trusted.
 - If you don't have the .NET 8 runtime installed, it will install it for you.
 
 ## Pre-Requisites
@@ -33,7 +33,7 @@ The installer uses Click-Once technology. After initial installation, the applic
 ***
 
 # Quick Start
-After you have a either successfully built the app, or downloaded and installed it, do the following to get started using the app.
+After successfully building the app from source, or downloading and installed it from above, do the following to get started using the app.
 
 - Start the application
 - Under the Settings tab, set the following settings:
