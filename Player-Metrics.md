@@ -6,11 +6,11 @@ Each combat instance has a list of Players. Each Player has a list of events/abi
 - Started: The start time of the combat instance.
 - Ended: The end time of the combat instance.
 - Duration: Ended - Started.
-- (Experimental) Map: It's difficult detecting a map using the STO combat log. In most cases it can at least detect if the map is Ground or Space based.
-  - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 - Players: The number of players detected.
 - Non-Players: The number of non-players detected.
 - Events: The total number of events/abilities used.
+- (Experimental) Map: It's difficult detecting a map using the STO combat log. In most cases it can at least detect if the map is Ground or Space based.
+  - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 
 ## Player level Metrics
 Most of the player level metrics are total for all events/abilities combined.
