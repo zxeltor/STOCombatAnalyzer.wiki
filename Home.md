@@ -22,6 +22,7 @@ Welcome to the wiki for Star Trek Online Combat Analyzer
 | 2024-08-14 | 1.8.0 | Added a feature to event type breakdown section. You can now pick which metric to display in the bar chart. |
 | 2024-08-16 | 1.9.0 | Add a new configurable feature to detect player inactive timespans, and apply them to DPS and HPS metrics. |
 | 2024-08-17 | 1.9.1 | Fixing a bug introduced in the last release. Had a use case where DPS and HPS calculations were coming back negative. |
+| 2024-08-17 | 1.10.0 | I was bored, so I added a new feature to download and install the latest official MapDetectionSettings JSON.
 
 ***
 
