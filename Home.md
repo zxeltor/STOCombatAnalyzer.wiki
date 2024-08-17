@@ -11,6 +11,7 @@
 - 2024-08-13 - 1.7.0 - Reorganized the UI a bit to improve workflow and layout. Added a couple parameters to support the layout changes.
 - 2024-08-14 - 1.8.0 - Added a feature to event type breakdown section. You can now pick which metric to display in the bar chart.
 - 2024-08-16 - 1.9.0 - Add a new configurable feature to detect player inactive timespans, and apply them to DPS and HPS metrics.
+- 2024-08-17 - 1.9.1 - Fixing a bug introduced in the last release. Had a use case where DPS and HPS calculations were coming back negative.
 
 ***
 
