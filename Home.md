@@ -9,7 +9,9 @@ Welcome to the wiki for Star Trek Online Combat Analyzer
 # Overview
 Star Trek Online Combat Analyzer began as a project to squelch extreme boredom. I had seen videos and various blurbs from other STO players using combat parsers. I was curious, so after a little research, I found the following reddit post concerning the STO combat log file. [Reddit Link](https://www.reddit.com/r/stobuilds/comments/39ku0q/understanding_the_sto_combat_log/)
 
-It started small, and has become something I enjoy playing with.
+It started as a small research project in April 2024, and it's become an app I use constantly to explore my adventures in STO.
+
+Feel free to download and play with the app. See the [Installer](#installer) section if you're interested.
 
 # Revision History
 
