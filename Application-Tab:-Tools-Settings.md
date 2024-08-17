@@ -1,9 +1,13 @@
 # Interface Layout
 
 ## Tools
-- **Import Map Detection Settings**: You can use this button to import the latest CombatMapDetectionSettings.json file from [STOCombatAnalyzer.Settings](https://github.com/zxeltor/STOCombatAnalyzer.Settings) repo.
+- **Download Latest Map Detection Settings**: You can use this to button to automatically download and import the latest CombatMapDetectionSettings.json file from the [STOCombatAnalyzer.Settings](https://github.com/zxeltor/STOCombatAnalyzer.Settings) repo.
+
+- **Import Map Detection Settings**: You can use this to button to manually import the latest CombatMapDetectionSettings.json file from the [STOCombatAnalyzer.Settings](https://github.com/zxeltor/STOCombatAnalyzer.Settings) repo, or from another source.
+
 - **Reset Map Detection Settings**: If you manually imported a newer version of the CombatMapDetectionSettings.json file, you can use this button to revert back to the application default.
   - Note: The application default typically gets updated with each new release, with the latest CombatMapDetectionSettings.json file from [STOCombatAnalyzer.Settings](https://github.com/zxeltor/STOCombatAnalyzer.Settings) repo.
+
 - **Export Selected Combat**: This button is used to export and JSON representation of a combat instance. This is primarily for troubleshooting purposes. 
 
 ## Settings
