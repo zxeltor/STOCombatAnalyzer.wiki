@@ -1,3 +1,33 @@
+
+# Player Metrics
+Each combat instance has a list of Players. Each Player has a list of events/abilities they performed during that combat instance.
+
+## Combat level Metrics
+- Started: The start time of the combat instance.
+- Ended: The end time of the combat instance.
+- Duration: Ended - Started.
+- (Experimental) Map: It's difficult detecting a map using the STO combat log. In most cases it can at least detect if the map is Ground or Space based.
+  - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
+- Players: The number of players detected.
+- Non-Players: The number of non-players detected.
+- Events: The total number of events/abilities used.
+
+## Player level Metrics
+Most of the player level metrics are total for all events/abilities combined.
+
+- Name: The display label for the player in game.
+- Id: A unique id for the player, not typically displayed in game.
+- Started: The first time the player used an event/ability in the combat instance.
+- Ended: The last time the player used an event/ability in the combat instance.
+- Duration: Ended - Started.
+- Attacks: The total number of attacks between Started and Ended for the Player. 
+- Kills: The total number of kills between Started and Ended for the Player.
+- Damage: The total amount of damage between Started and Ended for the Player. 
+- DPS: The total amount of DPS between Started and Ended for the Player. 
+- (Experimental/Optional) Inactive: The total amount of time the Player was inactive between Started and Ended.
+  - Note: If this is enabled, this is used to adjust Player DPS and HPS values.
+
+## Event/Ability level Metrics
 - Damage: The total amount of damage for this event/ability type by the player.
 - Dps: Damage per second for this event/ability type by the player.
 - Heals: The total amount of heals for this event/ability type by the player.
