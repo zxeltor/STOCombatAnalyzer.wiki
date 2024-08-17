@@ -19,7 +19,7 @@
 ***
 
 # Installer
-The installer uses Click-Once technology. After initial installation, the application checks with the server each time it's launch, and gives the option to update itself.
+The installer uses Click-Once technology. After initial installation, the application checks with the server each time it's launched, and gives the user the option to automatically update it. This saves the user from constantly having to manually download newer versions.
 
 [Download](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
@@ -33,23 +33,25 @@ The installer uses Click-Once technology. After initial installation, the applic
 ***
 
 # Quick Start
-After you have a successful build, do the following to get started using the application.
+After you have a either successfully built the app, or downloaded and installed it, do the following to get started using the app.
 
 - Start the application
 - Under the Settings tab, set the following settings:
   - **CombatLogPath**: Set this to match the STO log folder on your local machine.
     - If you click the **select** button, a folder select dialog will appear to help you select a folder.
-    - If you click the **detect** button, the application will attempt to get the STO install folder from the windows registry. A dialog box will appear to let you know if it was succesfull, and will update the field with the STO log folder if it was.
+    - If you click the **detect** button, the application will attempt to get the STO install folder from the windows registry. A dialog box will appear to let you know if it was successful, and will update the field with the STO log folder if it was.
   - **CombatLogPathFilePattern**: Set a file pattern used to select one or more combat log files.
-    - This search pattern supports wildcards so more then one file can be selected.
+    - This search pattern supports wildcards, so you can set this to return more then one file.
   - (Optional) **MyCharacter**: An identifier used to select a player when a new combat instance is chosen.
-    - This comes in handy when browsing through multiple combat instances via the Combat List dropdown. For example, I have mine set to @zxeltor so it will pick all of my characters, intead of specific character.
+    - This comes in handy when browsing through multiple combat instances via the Combat List dropdown. For example, I have mine set to @zxeltor so it will pick all of my characters, instead of specific character.
   - (Optional) **HowFarBackForCombat**: How far back in hours to pull combat log data.
+    - **Note:** Setting this parameter can reduce the time the application takes to parse the STO combat log file(s).
   - (Optional) **PurgeCombatLogs**: Enable combat log folder purge at application startup.
     - Note: If only one combat log exists, it won't be purged regardless of how old it is.
   - (Optional) **HowLongToKeepLogs**: How long to keep logs in days, before they are purged.
   - (Optional) **DebugLogging**: Enables debug logging. This also enables/disables a few information dialogs in the UI.
     - **Open Log File**: This button attempts to open the log file for the application in your default text file viewer/editor.
+  - (Optional) **DetectionsSettingsVisibleInUi**: This is an experimental feature. This makes the Detection Setting Editor tab in the UI visible.
 
 - Switch to the Log File Analyzer tab:
 - Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If successful, a dialog will appear and inform you of success, or failure. If a failure occurs, there should be details on what to do.
