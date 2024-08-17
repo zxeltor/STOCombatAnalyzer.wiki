@@ -27,7 +27,9 @@ Welcome to the wiki for Star Trek Online Combat Analyzer
 ***
 
 # Installer
-The installer uses Click-Once technology. After initial download and installation, the application checks with the server each time it's launched, and gives the user the option to automatically update it. This saves the user from constantly having to manually download and install newer versions.
+The installer uses Click-Once technology. This means you should only have to download and install this app once.
+
+Thanks to Click-Once technology, the app checks with the server each time it's launched, and gives the user the option to automatically download update the app. This saves the user from constantly having to manually download and install newer versions.
 
 [Download](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
