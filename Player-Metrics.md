@@ -1,16 +1,16 @@
 
 # Player Metrics
-Each combat instance has a list of Players. Each Player has a list of events/abilities they performed during that combat instance.
+Each combat instance has a list of players. Each player has a list of events/abilities they performed during that combat instance.
 
 ## Combat level Metrics
 - **Started**: The start time of the combat instance.
 - **Ended**: The end time of the combat instance.
-- **Duration**: Ended - Started.
+- **Duration**: **Ended **- **Started**.
 - **Players**: The number of players detected.
 - **Non-Players**: The number of non-players detected.
 - **Events**: The total number of events/abilities used.
 - (Experimental) **Map**: The name of the map where combat took place.
-  - It's difficult detecting a map using the STO combat log. In most cases, the best it can do is detect if the map is Ground or Space based.
+  - It's difficult detecting a map using the STO combat log. In most cases, the best it can do is detect if the map is ground or space based.
   - See [wiki](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detection)
 
 ## Player level Metrics
@@ -20,12 +20,13 @@ Most of the player level metrics are a total for all events/abilities combined.
 - **Id**: A unique id for the player, not typically displayed in game.
 - **Started**: The first time the player used an event/ability in the combat instance.
 - **Ended**: The last time the player used an event/ability in the combat instance.
-- **Duration**: Ended - Started.
-- **Attacks**: The total number of attacks between Started and Ended for the Player. 
-- **Kills**: The total number of kills between Started and Ended for the Player.
-- **Damage**: The total amount of damage between Started and Ended for the Player. 
-- **DPS**: The total amount of DPS between Started and Ended for the Player. 
-- (Experimental/Optional) **Inactive**: The total amount of time the Player was inactive between Started and Ended.
+- **Duration**: **Ended **- **Started**.
+- **Attacks**: The total number of attacks between **Started **and **Ended **for the player. 
+- **Kills**: The total number of kills between **Started** and **Ended** for the player.
+- **Damage**: The total amount of damage between **Started** and **Ended** for the player. 
+- **DPS**: The total amount of DPS between **Started** and **Ended** for the player. 
+- (Experimental/Optional) **Inactive**: The total amount of time the player was inactive between **Started** and **Ended**.
+  - Note: This will adjust your DPS and HPS values if this feature is available.
 
 ## Event/Ability level Metrics
 - **Damage**: The total amount of damage for this event/ability type by the player.
