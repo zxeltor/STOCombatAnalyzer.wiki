@@ -70,8 +70,8 @@ After you have a either successfully built the app, or downloaded and installed 
     - (Conditional) **MinDelayInSecondsBeforeInactive**: A Player needs to be inactive for this many seconds, before a timespan can be marked as Inactive. Inactive means the user was in combat, and not attacking.
 
 - Switch to the Log File Analyzer tab:
-- Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If successful, a dialog will appear and inform you of success, or failure. If a failure occurs, there should be details on what to do.
-- After a successfull parse, you can choose a combat instance from the Combat List dropdown.
+- Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If a failure occurs, there should be details on what to do.
+- After a successful parse, you can choose a combat instance from the Combat Select dropdown.
 - If all goes well, you should see something similar to what's displayed in Figure 1.
 
 ***
