@@ -1,9 +1,13 @@
 Welcome to the wiki for Star Trek Online Combat Analyzer
 
+- [Overview](#overview)
 - [Revision History](#revision-history)
 - [Installer](#installer)
 - [Quick Start](#quick-start)
 - [Screen Shots](#screen-shots)
+
+# Overview
+Star Trek Online Combat Analyzer began as project to squelch extreme boredom. I had seen videos and various blurbs of other STO players using combat parsers.
 
 # Revision History
 
