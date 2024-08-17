@@ -20,7 +20,9 @@ The installer uses Click-Once technology. After initial installation, the applic
 
 [Download](https://starfleet.engineer/StoCombatAnalyzer/Installer/setup.exe)
 
-**Note:** The installer is signed with a test certificate, so Windows will pop up warnings about the installer.
+**Notes:** 
+- The installer is signed with a test certificate, so Windows will pop up warnings about the installer.
+- If you don't have the .NET 8 runtime installed, it will install it for you.
 
 ## Pre-Requisites
 .NET 8 runtime
