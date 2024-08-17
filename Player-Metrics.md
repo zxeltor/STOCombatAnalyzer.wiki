@@ -27,15 +27,17 @@ Most of the player level metrics are a total for all events/abilities combined.
   - Note: This will adjust your DPS and HPS values if this feature is enabled. 
   - See **EnableInactiveTimeAdjustments** in [Tools/Settings](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Application-Tab:-Tools-Settings#settings)
 
-# Event/Ability level Metrics
-- **Damage**: The total amount of damage for this event/ability type by the player.
-- **DPS**: Damage per second for this event/ability type by the player.
-- **Heals**: The total amount of heals for this event/ability type by the player.
-- **HPS**: Heals per second for this event/ability type by the player.
-- **MaxDamageHit**: The highest damage hit for this event/ability type by the player.
-- **HullDamage**: The total amount of damage to the hull of a ship (or player HP), for this event/ability type by the player.
-- **ShieldDamage**: The total amount of shield damage done by this event/ability type by the player.
-- **Attacks**: The total number of attacks of this event/ability type by the player.
-- **Kills**: The total number of kill of this event/ability type by the player.
-- **CriticalPercentage**: The critical hit chance achieved for this event/ability type by the player.
-- **FlankPercentage**: The flank hit chance achieved for this event/ability type by the player.
+# EventType level Metrics
+Each event/ability/weapon counts as an event type. i.e Phaser Array, Plasma Torpedo, Gravity Well III, and etc. 
+
+- **Damage**: The total amount of damage for this event type by the player.
+- **DPS**: Damage per second for this event type by the player.
+- **Heals**: The total amount of heals for this event type by the player.
+- **HPS**: Heals per second for this event type by the player.
+- **MaxDamageHit**: The highest damage hit for this event type by the player.
+- **HullDamage**: The total amount of damage to the hull of a ship (or player HP), for this event type by the player.
+- **ShieldDamage**: The total amount of shield damage done by this event type by the player.
+- **Attacks**: The total number of attacks of this event type by the player.
+- **Kills**: The total number of kill of this event type by the player.
+- **CriticalPercentage**: The critical hit chance achieved for this event type by the player.
+- **FlankPercentage**: The flank hit chance achieved for this event type by the player.
