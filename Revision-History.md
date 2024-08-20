@@ -1,5 +1,3 @@
-# Revision History
-
 | Date | Version | Description |
 | ------- | ------- | ------- |
 | 2024-06-24 | 1.1.0 | Added the map detection feature. |
