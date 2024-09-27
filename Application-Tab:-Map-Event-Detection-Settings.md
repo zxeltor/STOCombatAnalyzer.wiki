@@ -1,5 +1,5 @@
 # Notes
-- When changes are made to the detection settings, you'll need to switch back to the Log File Analyzer tab and click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) **Parse Log(s)** button, before any changes you made will be reflected in the combat instances list in the **Combat List** dropdown.
+- When changes are made to the detection settings, you'll need to switch back to the Log File Analyzer tab and click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/glyphicons-82-refresh.png) **Parse Log(s)** button, before any changes you made will be reflected in the combat instances list in the **Combat List** dropdown.
 - Changes are made in real-time, and you don't need to save them to see how they affect the **Combat List** dropdown.
 
 # Interface Layout
@@ -26,4 +26,4 @@ See [Map Detection](https://github.com/zxeltor/STOCombatAnalyzer/wiki/Map-Detect
 
 ***
 Figure 1:  A screen shot of the Detection Settings Editor tab.
-![Detection settingss](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_detection.jpg)
+![Detection settingss](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot_detection.jpg)
