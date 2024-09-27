@@ -70,7 +70,7 @@ After successfully building the app from source, or downloading and installed it
     - (Conditional) **MinDelayInSecondsBeforeInactive**: A Player needs to be inactive for this many seconds, before a timespan can be marked as Inactive. Inactive means the user was in combat, and not attacking.
 
 - Switch to the Log File Analyzer tab:
-- Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If a failure occurs, there should be details on what to do.
+- Click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/glyphicons-82-refresh.png) "Parse Log(s)" button. This parses the STO combat logs. If a failure occurs, there should be details on what to do.
 - After a successful parse, you can choose a combat instance from the Combat Select dropdown.
 - If all goes well, you should see something similar to what's displayed in Figure 1.
 
@@ -78,13 +78,13 @@ After successfully building the app from source, or downloading and installed it
 
 # Screen Shots
 Figure 1: What the UI looks like after a successful parse, and a combat instance was selected in the Combat List dropdown.
-![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot.jpg)
+![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot.jpg)
 
 Figure 2: The tools and settings tab
-![The tools and settings tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_tools.jpg)
+![The tools and settings tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot_tools.jpg)
 
 Figure 3: Detection Settings Editor tab
-![Detection Settings Editor tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_detection.jpg)
+![Detection Settings Editor tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot_detection.jpg)
 
 Figure 4: The about tab
-![The about tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot_about.jpg)
+![The about tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot_about.jpg)
