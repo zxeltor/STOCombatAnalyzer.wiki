@@ -1,5 +1,5 @@
 # Interface Layout
-When you click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/glyphicons-82-refresh.png) **Parse Log(s)** button, the application goes to the STO combat log folder and parses all available combat logs. The log entries are then organized into combat instances, which populates the **Combat List** dropdown list.
+When you click the ![Parse Log(s)](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/glyphicons-82-refresh.png) **Parse Log(s)** button, the application goes to the STO combat log folder and parses all available combat logs. The log entries are then organized into combat instances, which populates the **Combat List** dropdown list.
 
 ## Combat List
 When you select a combat instance from the **Combat List**, the **Combat Details** section is populated with information on the selected combat instance.
@@ -21,7 +21,7 @@ This data grid displays the raw data from the STO combat logs related to the cur
 - By default, not all of the fields from the log displayed. If you right-click on the grid, a context menu will appear, and you can enable/disable any of available fields from the STO combat logs.
 
 ## Event(s) Magnitude Plot
-This scatter plot displays the currently selected Player or Non-Player damage type over time. When you select a marker on the scatter splot, it will highlight an entry in the data grid (circled in yellow).
+This scatter plot displays the currently selected Player or Non-Player damage type over time. When you select a marker on the scatter plot, it will highlight an entry in the data grid (circled in yellow).
 
 If you select another damage type from the filter dropdown, the scatter plot and **Event(s): DataGrid**, will switch to displaying data for that damage type.
 
@@ -30,4 +30,4 @@ Notes:
 - You can display/overlay the MagnitudeBase field from the STO combat logs by selecting the **MagnitudeBase** checkbox.
 
 Figure 1:  A screen shot of the main application tab.
-![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombatAnalyser.Interface/Images/StoCombatAnalyzerScreenShot.jpg)
+![The main tab](https://github.com/zxeltor/STOCombatAnalyzer/blob/master/zxeltor.StoCombat.Analyser/Images/StoCombatAnalyzerScreenShot.jpg)
