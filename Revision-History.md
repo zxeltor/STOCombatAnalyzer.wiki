@@ -16,4 +16,6 @@
 | 2024-08-17 | 1.10.0 | I was bored, so I added a new feature to download and install the latest official MapDetectionSettings JSON. |
 | 2024-08-21 | 1.11.0 | A couple bug fixes and several enhancements. See [Release](https://github.com/zxeltor/STOCombatAnalyzer/releases/tag/v1.11.0) for details. |
 | 2024-09-02 | 1.12.0 | Several enhancements, and moved a few items into their own library. See [Release](https://github.com/zxeltor/STOCombatAnalyzer/releases/tag/v1.12.0) |
-| 2024-09-02 | 2.1.0 | A few processing enhancements, and a rework of the main config object. See [Release](https://github.com/zxeltor/STOCombatAnalyzer/releases/tag/v2.1.0) |
+| 2024-09-27 | 2.1.0 | A few processing enhancements, and a rework of the main config object. See [Release](https://github.com/zxeltor/STOCombatAnalyzer/releases/tag/v2.1.0) |
+
+| 2024-09-28 | 2.1.2 | Switched from using local project to nuget package. Added additional parse validation. See [Release](https://github.com/zxeltor/STOCombatAnalyzer/releases/tag/v2.1.2) |
