@@ -3,7 +3,7 @@ Each combat instance has a list of players. Each player has a list of events/abi
 # Combat level Metrics
 - **Started**: The start time of the combat instance.
 - **Ended**: The end time of the combat instance.
-- **Duration**: **Ended **- **Started**.
+- **Duration**: **Ended**- **Started**.
 - **Players**: The number of players detected.
 - **Non-Players**: The number of non-players detected.
 - **Events**: The total number of events/abilities used.
@@ -18,8 +18,8 @@ Most of the player level metrics are a total for all EventTypes combined.
 - **Id**: A unique id for the player, not typically displayed in game.
 - **Started**: The first time the player used an event/ability in the combat instance.
 - **Ended**: The last time the player used an event/ability in the combat instance.
-- **Duration**: **Ended **- **Started**.
-- **Attacks**: The total number of attacks between **Started **and **Ended **for the player. 
+- **Duration**: **Ended**- **Started**.
+- **Attacks**: The total number of attacks between **Started** and **Ended** for the player. 
 - **Kills**: The total number of kills between **Started** and **Ended** for the player.
 - **Damage**: The total amount of damage between **Started** and **Ended** for the player. 
 - **DPS**: The total amount of DPS between **Started** and **Ended** for the player. 
